@@ -16,7 +16,11 @@ class RuleSet
 
             'ordered_imports' => ['imports_order' => ['class', 'function', 'const'], 'sort_algorithm' => 'alpha'],
 
+            'native_function_invocation' => ['scope' => 'namespaced'],
+            'global_namespace_import' => ['import_functions' => true],
+
             'type_declaration_spaces' => true,
+            'nullable_type_declaration_for_default_null_value' => true,
 
             'array_syntax' => ['syntax' => 'short'],
             'no_trailing_comma_in_singleline' => true,
